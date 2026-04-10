@@ -1,0 +1,43 @@
+Name: dictpaste
+
+Subtitle: Voice to text, on device
+
+Description:
+Record, transcribe, and paste or share. All processing happens on your device - no cloud, no accounts, no data collection.
+
+dictpaste uses WhisperKit to run speech recognition directly on device. Choose from multiple model sizes depending on your accuracy needs and available resources.
+
+- Tap to record, tap to stop
+- Transcription copies to clipboard automatically
+- Share text to any app
+- Multiple Whisper model sizes (base through large)
+- Works offline
+- Background recording support
+- Siri Shortcuts integration
+
+Keywords: speech to text,voice to text,transcription,dictation,whisper,offline,privacy,recorder
+
+In-App Purchases (consumable):
+
+  Reference: Small Tip
+  Product ID: com.hwrok.dictpaste.tip.small
+  Display Name: Small Tip
+  Description: Gas station Monster
+  Price: $1.99
+
+  Reference: Medium Tip
+  Product ID: com.hwrok.dictpaste.tip.medium
+  Display Name: Medium Tip
+  Description: Gas station 3-for-2 (kinda)
+  Price: $4.99
+
+  Reference: Large Tip
+  Product ID: com.hwrok.dictpaste.tip.large
+  Display Name: Large Tip
+  Description: Full Kyle starter pack
+  Price: $9.99
+
+Category: Utilities
+
+Privacy Policy: https://raw.githubusercontent.com/hwrok/dictpaste-app/main/appstore/privacy-policy.txt
+Support URL: https://github.com/hwrok/dictpaste-app/issues

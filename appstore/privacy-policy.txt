@@ -1,0 +1,5 @@
+Privacy Policy
+
+dictpaste does not collect, store, or transmit any personal data. All audio recording and transcription happens entirely on your device. No analytics, no accounts, no network requests beyond optional model downloads from Hugging Face.
+
+If you have questions, open an issue at https://github.com/hwrok/dictpaste-app.

@@ -1,0 +1,52 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "extended-srgb:0.00000,0.78431,0.70196,1.00000",
+      "display-p3:0.00000,0.63671,0.77258,1.00000"
+    ],
+    "orientation": {
+      "start": {
+        "x": 0.5,
+        "y": 0
+      },
+      "stop": {
+        "x": 0.5,
+        "y": 0.7
+      }
+    }
+  },
+  "groups": [
+    {
+      "layers": [
+        {
+          "image-name": "clipboard.png",
+          "name": "clipboard",
+          "position": {
+            "scale": 0.78,
+            "translation-in-points": [0, 0]
+          }
+        },
+        {
+          "image-name": "mic.png",
+          "name": "mic",
+          "position": {
+            "scale": 0.43,
+            "translation-in-points": [0, 71.8]
+          }
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.5
+      }
+    }
+  ],
+  "supported-platforms": {
+    "circles": ["watchOS"],
+    "squares": "shared"
+  }
+}
