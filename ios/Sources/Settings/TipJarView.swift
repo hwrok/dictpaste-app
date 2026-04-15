@@ -5,6 +5,7 @@ struct TipJarView: View {
     @State private var products: [Product] = []
     @State private var loaded = false
     @State private var thankYou = false
+    @State private var purchasingId: String?
 
     private static let productIds = [
         "com.hwrok.dictpaste.tip.small",
@@ -39,9 +40,15 @@ struct TipJarView: View {
                             HStack {
                                 Text(String(localized: Self.labels[product.id] ?? "tips.small"))
                                 Spacer()
-                                Text(product.displayPrice)
+                                if purchasingId == product.id {
+                                    ProgressView()
+                                        .controlSize(.small)
+                                } else {
+                                    Text(product.displayPrice)
+                                }
                             }
                         }
+                        .disabled(purchasingId != nil)
                     }
                 } footer: {
                     Text(String(localized: thankYou ? "tips.thanks" : "tips.footer"))
@@ -65,9 +72,15 @@ struct TipJarView: View {
     }
 
     private func purchase(_ product: Product) async {
+        purchasingId = product.id
+        defer { purchasingId = nil }
+
         do {
             let result = try await product.purchase()
-            if case .success = result {
+            if case .success(let verification) = result {
+                if case .verified(let transaction) = verification {
+                    await transaction.finish()
+                }
                 thankYou = true
             }
         } catch {
